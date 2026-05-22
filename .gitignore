@@ -1,0 +1,4 @@
+models/
+llama.cpp/
+*.log
+.DS_Store
